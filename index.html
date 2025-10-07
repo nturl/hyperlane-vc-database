@@ -7,992 +7,124 @@
   <meta name="Generator" content="Cocoa HTML Writer">
   <meta name="CocoaVersion" content="2575.7">
   <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
   </style>
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="en"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Complete VC Portfolio Database - 800+ Companies&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #2D2D2D 0%, #1a1a1a 100%);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>max-width: 1600px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.header {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #000000 0%, #2D2D2D 100%);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 40px 30px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 3px solid #FF006B;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>h1 {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 36px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: -0.5px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>h1::before {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>content: '⚡ ';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #FF006B;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.subtitle {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 18px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.95;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.header-note {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.85;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-style: italic;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tabs {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #f8f9fa;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid #dee2e6;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>overflow-x: auto;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px 25px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: none;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #495057;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.2s;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>white-space: nowrap;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab:hover {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #e9ecef;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab.active {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 3px solid #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab-content {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab-content.active {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.controls {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px 30px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #f8f9fa;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid #e9ecef;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>gap: 15px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.search-box {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>flex: 1;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>min-width: 250px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.search-box input {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 15px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #dee2e6;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 6px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.search-box input:focus {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-color: #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.filter-select {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 15px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #dee2e6;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 6px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>min-width: 150px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.filter-select:focus {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-color: #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.btn {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 24px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 6px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.2s;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.btn-primary {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.btn-primary:hover {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #5568d3;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #6c757d;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary:hover {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #5a6268;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.stats {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px 30px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #f8f9fa;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));</p>
-<p class="p1"><span class="Apple-converted-space">            </span>gap: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.stat-card {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 2px 8px rgba(0,0,0,0.1);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.stat-number {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 32px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.stat-label {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #6c757d;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.table-container {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>overflow-x: auto;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 30px 30px 30px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>max-height: 600px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>overflow-y: auto;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>table {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-collapse: collapse;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>thead {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #f8f9fa;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>position: sticky;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>z-index: 10;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>th {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>text-align: left;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #495057;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid #dee2e6;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>user-select: none;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>th:hover {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #e9ecef;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>th::after {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>content: ' ↕';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.3;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 12px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>th.sorted-asc::after {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>content: ' ↑';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>opacity: 1;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>th.sorted-desc::after {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>content: ' ↓';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>opacity: 1;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>tbody tr {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid #f1f3f5;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>transition: background 0.2s;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>tbody tr:hover {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #f8f9fa;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>td {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #212529;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.vc-tag {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 4px 12px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 12px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin: 2px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-variant { background: #e7f5ff; color: #1864ab; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-galaxy { background: #fff3e0; color: #e65100; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-coinfund { background: #f3e5f5; color: #6a1b9a; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-asymmetric { background: #fce4ec; color: #c2185b; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-hypersphere { background: #e8f5e9; color: #2e7d32; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-kraken { background: #e0f2f1; color: #00695c; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-zeeprime { background: #fff9c4; color: #f57f17; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-circle { background: #e3f2fd; color: #1565c0; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tag-hack { background: #fce4ec; color: #ad1457; }</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.category-badge {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 4px 10px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 11px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 500;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #f1f3f5;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #495057;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin: 2px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.empty-state {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 60px 20px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #868e96;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.info-box {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin: 20px 30px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background: #e3f2fd;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-left: 4px solid #667eea;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 6px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.info-box h3 {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #1565c0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 16px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.info-box p {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #495057;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>@media (max-width: 768px) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>.controls {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>flex-direction: column;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>align-items: stretch;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>h1 {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>font-size: 24px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="header"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1&gt;Hyperlane Chain Deployment Database&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="subtitle"&gt;850+ Integration Targets Across 9 Leading Crypto VCs&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="header-note"&gt;Permissionless Interoperability • Go Anywhere&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="tabs"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="tab active" onclick="switchTab('all')"&gt;All Companies (800+)&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="tab" onclick="switchTab('l1l2')"&gt;L1/L2 Only&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="tab" onclick="switchTab('defi')"&gt;DeFi Only&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="tab" onclick="switchTab('infra')"&gt;Infrastructure&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="tab" onclick="switchTab('by-vc')"&gt;By VC Firm&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="tab-all" class="tab-content active"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="controls"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="search-box"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="searchAll" placeholder="Search companies, VCs, or categories..." oninput="filterTable('all')"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;select id="vcFilterAll" class="filter-select" onchange="filterTable('all')"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value=""&gt;All VCs (9 firms)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Hack"&gt;Hack VC (150+)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="CoinFund"&gt;CoinFund (165)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Hypersphere"&gt;Hypersphere (133)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Zeeprime"&gt;Zeeprime (114)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Kraken"&gt;Kraken Ventures (81)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Variant"&gt;Variant (77)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Galaxy"&gt;Galaxy Ventures (220+)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Asymmetric"&gt;Asymmetric (18)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Circle"&gt;Circle Ventures (13)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;select id="categoryFilterAll" class="filter-select" onchange="filterTable('all')"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value=""&gt;All Categories&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="L1/L2"&gt;L1/L2 Blockchains&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="DeFi"&gt;DeFi&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Infrastructure"&gt;Infrastructure&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="NFT"&gt;NFT&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Gaming"&gt;Gaming&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Security"&gt;Security&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="AI"&gt;AI/ML&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="DePin"&gt;DePin&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-primary" onclick="exportToCSV('all')"&gt;Export All CSV&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-secondary" onclick="exportFiltered('all')"&gt;Export Filtered CSV&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stats"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number" id="totalAll"&gt;850+&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Total Companies&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number" id="visibleAll"&gt;850+&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Currently Visible&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number"&gt;9&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;VC Firms&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number"&gt;12+&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Categories&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="info-box"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3&gt;📊 Portfolio Breakdown&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;&lt;strong&gt;Largest Portfolios:&lt;/strong&gt; Galaxy (220+), CoinFund (165), Hack VC (150+), Hypersphere (133), Zeeprime (114)&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p&gt;&lt;strong&gt;Coverage:&lt;/strong&gt; This database includes L1/L2 blockchains, DeFi protocols, infrastructure providers, gaming, NFTs, security, AI integration, and more.&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="table-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;table id="tableAll"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('all', 0)"&gt;Company&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('all', 1)"&gt;VC Investor&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('all', 2)"&gt;Category&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('all', 3)"&gt;Description&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tbody id="tbody-all"&gt;&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/table&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="tab-l1l2" class="tab-content"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="controls"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="search-box"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="searchL1L2" placeholder="Search L1/L2 blockchains..." oninput="filterTable('l1l2')"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-primary" onclick="exportToCSV('l1l2')"&gt;Export L1/L2 CSV&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stats"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number" id="totalL1L2"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;L1/L2 Companies&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="table-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;table id="tableL1L2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('l1l2', 0)"&gt;Company&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('l1l2', 1)"&gt;VC Investor&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('l1l2', 3)"&gt;Description&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tbody id="tbody-l1l2"&gt;&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/table&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="tab-defi" class="tab-content"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="controls"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="search-box"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="searchDeFi" placeholder="Search DeFi protocols..." oninput="filterTable('defi')"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-primary" onclick="exportToCSV('defi')"&gt;Export DeFi CSV&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stats"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number" id="totalDeFi"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;DeFi Companies&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="table-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;table id="tableDeFi"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('defi', 0)"&gt;Company&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('defi', 1)"&gt;VC Investor&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('defi', 3)"&gt;Description&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tbody id="tbody-defi"&gt;&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/table&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="tab-infra" class="tab-content"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="controls"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="search-box"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="searchInfra" placeholder="Search infrastructure companies..." oninput="filterTable('infra')"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-primary" onclick="exportToCSV('infra')"&gt;Export Infrastructure CSV&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stats"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number" id="totalInfra"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Infrastructure Companies&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="table-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;table id="tableInfra"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('infra', 0)"&gt;Company&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('infra', 1)"&gt;VC Investor&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('infra', 3)"&gt;Description&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tbody id="tbody-infra"&gt;&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/table&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="tab-by-vc" class="tab-content"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="controls"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;select id="vcSelect" class="filter-select" onchange="filterByVC()"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Hack"&gt;Hack VC (150+)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="CoinFund"&gt;CoinFund (165)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Hypersphere"&gt;Hypersphere (133)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Zeeprime"&gt;Zeeprime (114)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Kraken"&gt;Kraken Ventures (81)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Variant"&gt;Variant (77)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Galaxy"&gt;Galaxy Ventures (220+)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Asymmetric"&gt;Asymmetric (18)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="Circle"&gt;Circle Ventures (13)&lt;/option&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button class="btn btn-primary" onclick="exportByVC()"&gt;Export This VC CSV&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="stats"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="stat-card"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-number" id="totalByVC"&gt;0&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="stat-label"&gt;Companies&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="table-container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;table id="tableByVC"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('by-vc', 0)"&gt;Company&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('by-vc', 2)"&gt;Category&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;th onclick="sortTable('by-vc', 3)"&gt;Description&lt;/th&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/thead&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tbody id="tbody-by-vc"&gt;&lt;/tbody&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/table&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Comprehensive portfolio data - representative sample with major companies</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const allCompanies = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>// HACK VC - Major companies from 150+ portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'EigenLayer', vc: 'Hack', category: 'Infrastructure', description: 'Ethereum restaking protocol for cryptoeconomic security' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Berachain', vc: 'Hack', category: 'L1/L2', description: 'EVM-compatible L1 with Proof-of-Liquidity consensus' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Morpho', vc: 'Hack', category: 'DeFi', description: 'Lending protocol optimizer' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Grass', vc: 'Hack', category: 'AI', description: 'Data infrastructure powering AI models' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Kamino', vc: 'Hack', category: 'DeFi', description: 'Unified DeFi protocol for lending and liquidity' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Initia', vc: 'Hack', category: 'Infrastructure', description: 'Network for interwoven rollups' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Sui', vc: 'Hack', category: 'L1/L2', description: 'Layer 1 blockchain platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Babylon', vc: 'Hack', category: 'Infrastructure', description: 'Bitcoin staking for decentralized economy security' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Dinari', vc: 'Hack', category: 'DeFi', description: 'Tokenized securities platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Miden', vc: 'Hack', category: 'L1/L2', description: 'Next-gen edge blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'PIN AI', vc: 'Hack', category: 'AI', description: 'Personal AI protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Theoriq', vc: 'Hack', category: 'AI', description: 'Modular AI agent base layer' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: '1Money', vc: 'Hack', category: 'Payments', description: 'Stablecoin payments network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Hyperlane', vc: 'Hack', category: 'Infrastructure', description: 'Open interoperability framework' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gaib', vc: 'Hack', category: 'AI', description: 'DeFi layer for compute assets' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'TAC', vc: 'Hack', category: 'Infrastructure', description: 'EVM-compatible network for TON' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Pharos', vc: 'Hack', category: 'L1/L2', description: 'Layer-1 EVM-compatible blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Solayer', vc: 'Hack', category: 'Infrastructure', description: 'Liquid restaking network on Solana' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Vertex Protocol', vc: 'Hack', category: 'DeFi', description: 'DEX for spot and derivatives on Arbitrum' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'NonCo', vc: 'Hack', category: 'Trading', description: 'Digital asset brokerage for institutions' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Parcl', vc: 'Hack', category: 'DeFi', description: 'Real estate market index trading' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Goldfinch', vc: 'Hack', category: 'DeFi', description: 'Crypto credit without collateral' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Across', vc: 'Hack', category: 'Infrastructure', description: 'Cross-chain bridge for L2s' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'AltLayer', vc: 'Hack', category: 'Infrastructure', description: 'Rollup launch platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gelato', vc: 'Hack', category: 'Infrastructure', description: 'Rollup-as-a-service' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'ConsenSys', vc: 'Hack', category: 'Infrastructure', description: 'Blockchain software (MetaMask, Infura)' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Exabits', vc: 'Hack', category: 'DePin', description: 'Decentralized compute network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'ImgnAI', vc: 'Hack', category: 'AI', description: 'Generative AI platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Elixir', vc: 'Hack', category: 'DeFi', description: 'DPoS network for orderbook liquidity' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Monkey Tilt', vc: 'Hack', category: 'Gaming', description: 'Crypto sports betting platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Soon', vc: 'Hack', category: 'Infrastructure', description: 'Efficient rollup stack with SVM' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Conduit', vc: 'Hack', category: 'Payments', description: 'Cross-border payment infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Ritual', vc: 'Hack', category: 'AI', description: 'AI coprocessor for blockchains' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Superstate', vc: 'Hack', category: 'DeFi', description: 'Tokenized financial products' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Rio Network', vc: 'Hack', category: 'Infrastructure', description: 'Liquid restaking network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Fhenix', vc: 'Hack', category: 'Infrastructure', description: 'Fully homomorphic encryption L2' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Hyperdrive', vc: 'Hack', category: 'DeFi', description: 'Stablecoin money market for Hyperliquid' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Metadrop', vc: 'Hack', category: 'Infrastructure', description: 'Token launch platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Theo', vc: 'Hack', category: 'Trading', description: 'Institutional trading infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'vfat', vc: 'Hack', category: 'DeFi', description: 'Yield farming calculator' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Republic', vc: 'Hack', category: 'Trading', description: 'Private market investment platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gravity Markets', vc: 'Hack', category: 'Trading', description: 'Mandate management solutions' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Agora', vc: 'Hack', category: 'DeFi', description: 'Stablecoin infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Spicenet', vc: 'Hack', category: 'Infrastructure', description: 'Unified liquidity layer' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Chateau', vc: 'Hack', category: 'DeFi', description: 'Institutional-grade RWAs' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Aligned Layer', vc: 'Hack', category: 'Infrastructure', description: 'Universal verification layer for Ethereum' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Eclipse', vc: 'Hack', category: 'L1/L2', description: 'Ethereum Solana VM L2' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'io.net', vc: 'Hack', category: 'DePin', description: 'Decentralized GPU clusters for AI' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Zero Gravity', vc: 'Hack', category: 'AI', description: 'Web3 GenAI infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Goldilocks', vc: 'Hack', category: 'DeFi', description: 'DeFi infrastructure for Berachain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Raven DAO', vc: 'Hack', category: 'DeFi', description: 'Cross-protocol liquidity provider' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Glue', vc: 'Hack', category: 'AI', description: 'AI-powered work chat' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Bitwave', vc: 'Hack', category: 'Other', description: 'Crypto tax and accounting' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'MYX', vc: 'Hack', category: 'DeFi', description: 'Decentralized perp exchange' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Donut', vc: 'Hack', category: 'AI', description: 'Agentic crypto browser' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Terrace', vc: 'Hack', category: 'Trading', description: 'Crypto trading venue access' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'SX Network', vc: 'Hack', category: 'L1/L2', description: 'Polygon L2 for betting and DeFi' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Featherless AI', vc: 'Hack', category: 'AI', description: 'LLM hosting platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Nocturne Labs', vc: 'Hack', category: 'Infrastructure', description: 'On-chain privacy protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Jasper', vc: 'Hack', category: 'AI', description: 'AI copilot for marketing' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Cega', vc: 'Hack', category: 'DeFi', description: 'Exotic options derivatives' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Sentient', vc: 'Hack', category: 'AI', description: 'Decentralized AI development substrate' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'M^0', vc: 'Hack', category: 'DeFi', description: 'Decentralized money middleware' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Helium', vc: 'Hack', category: 'DePin', description: 'Decentralized wireless network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Tari', vc: 'Hack', category: 'Infrastructure', description: 'Privacy-focused blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Pixel', vc: 'Hack', category: 'Gaming', description: 'Gamified casino platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Guild', vc: 'Hack', category: 'Infrastructure', description: 'Automated Web3 membership management' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Blocknative', vc: 'Hack', category: 'Infrastructure', description: 'On-chain observability platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Affine', vc: 'Hack', category: 'DeFi', description: 'Cross-chain savings protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'August Digital', vc: 'Hack', category: 'Trading', description: 'Institutional crypto platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Archimedes', vc: 'Hack', category: 'DeFi', description: 'Leverage protocol on Ethereum' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'MobileCoin', vc: 'Hack', category: 'Payments', description: 'Fast encrypted mobile payments' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'CoW Protocol', vc: 'Hack', category: 'DeFi', description: 'MEV-protected trading protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Perpetual Protocol', vc: 'Hack', category: 'DeFi', description: 'On-chain perpetuals DEX' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Overnight', vc: 'Hack', category: 'DeFi', description: 'Delta-neutral stablecoin yields' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Demox Labs', vc: 'Hack', category: 'Infrastructure', description: 'Zero-knowledge privacy infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Summer', vc: 'Hack', category: 'Infrastructure', description: 'Complex data problem tools' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'KINE', vc: 'Hack', category: 'DeFi', description: 'Zero gas fee DEX' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Noble', vc: 'Hack', category: 'Infrastructure', description: 'DAO sovereignty software' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'EthSign', vc: 'Hack', category: 'Infrastructure', description: 'Cryptographic consent verification' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Decrypt', vc: 'Hack', category: 'Other', description: 'Web3 media company' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Moonbounce', vc: 'Hack', category: 'Social', description: 'Collaborative web surfing' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Exponential', vc: 'Hack', category: 'DeFi', description: 'DeFi yield platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Veridise', vc: 'Hack', category: 'Security', description: 'Blockchain security audits' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Eaglebrook', vc: 'Hack', category: 'Other', description: 'Institutional crypto solutions' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Mirror', vc: 'Hack', category: 'Other', description: 'Web3 publishing platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Lit Protocol', vc: 'Hack', category: 'Infrastructure', description: 'Decentralized key management' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Symbiosis', vc: 'Hack', category: 'DeFi', description: 'Cross-chain AMM DEX' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'DELV', vc: 'Hack', category: 'DeFi', description: 'Suite of decentralized protocols' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'CoinStats', vc: 'Hack', category: 'Other', description: 'Crypto portfolio management' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Betdex', vc: 'Hack', category: 'Gaming', description: 'Decentralized sports betting' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'DeSo', vc: 'Hack', category: 'Social', description: 'Blockchain social media platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Ajna', vc: 'Hack', category: 'DeFi', description: 'P2P lending protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Aladdin', vc: 'Hack', category: 'DeFi', description: 'DeFi protocol incubator' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Blockdaemon', vc: 'Hack', category: 'Infrastructure', description: 'Blockchain infrastructure provider' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'NEAR Protocol', vc: 'Hack', category: 'L1/L2', description: 'Sharded PoS blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Avalanche', vc: 'Hack', category: 'L1/L2', description: 'Layer 1 with subnets' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Maker', vc: 'Hack', category: 'DeFi', description: 'Decentralized stablecoin protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Filecoin', vc: 'Hack', category: 'DePin', description: 'Decentralized storage network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'The Graph', vc: 'Hack', category: 'Infrastructure', description: 'Blockchain data indexing protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'ZKsync', vc: 'Hack', category: 'L1/L2', description: 'Zero-knowledge Ethereum L2' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'DYDX', vc: 'Hack', category: 'DeFi', description: 'Leading DeFi derivatives protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Cosmos', vc: 'Hack', category: 'L1/L2', description: 'Interoperable blockchain network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gauntlet', vc: 'Hack', category: 'DeFi', description: 'DeFi quantitative analysis' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Compound Labs', vc: 'Hack', category: 'DeFi', description: 'Leading DeFi lending protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'UMA Protocol', vc: 'Hack', category: 'Infrastructure', description: 'Optimistic oracle for Web3' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: '1inch', vc: 'Hack', category: 'DeFi', description: 'DEX aggregator' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Ethereum', vc: 'Hack', category: 'L1/L2', description: 'Leading smart contract platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Bitcoin', vc: 'Hack', category: 'L1/L2', description: 'First cryptocurrency' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Mina Protocol', vc: 'Hack', category: 'L1/L2', description: 'Lightweight ZK blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Zerion', vc: 'Hack', category: 'Wallet', description: 'Wallet for on-chain assets' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Celo', vc: 'Hack', category: 'L1/L2', description: 'Mobile-first blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Opyn', vc: 'Hack', category: 'DeFi', description: 'DeFi options protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Spacemesh', vc: 'Hack', category: 'L1/L2', description: 'Layer 1 blockchain protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Kadena', vc: 'Hack', category: 'L1/L2', description: 'Scalable PoW Layer 1' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Flashbots', vc: 'Hack', category: 'Infrastructure', description: 'MEV research and mitigation' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Mezo', vc: 'Hack', category: 'L1/L2', description: 'Bitcoin-native chain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'MilkyWay', vc: 'Hack', category: 'DeFi', description: 'Celestia liquid staking' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'First Digital', vc: 'Hack', category: 'DeFi', description: 'Digital assets financial institution' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Midas', vc: 'Hack', category: 'DeFi', description: 'Tokenized real-world assets' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Glow', vc: 'Hack', category: 'DePin', description: 'Carbon credit DePIN network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'DreamOS', vc: 'Hack', category: 'Infrastructure', description: 'Crypto operating system' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Rome Protocol', vc: 'Hack', category: 'DeFi', description: 'Hybrid DEX/CEX protocol' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// COINFUND - Major companies from 165 portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Veda', vc: 'CoinFund', category: 'DeFi', description: 'Vault infrastructure for DeFi' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'ZOOT', vc: 'CoinFund', category: 'Gaming', description: 'Onchain real-money gaming' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Sindri', vc: 'CoinFund', category: 'Infrastructure', description: 'Zero-knowledge proof generation' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Upshot', vc: 'CoinFund', category: 'NFT', description: 'NFT appraisal platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Polygon', vc: 'CoinFund', category: 'L1/L2', description: 'Ethereum Layer 2 scaling' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Icebreaker', vc: 'CoinFund', category: 'Identity', description: 'Open professional network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Perle', vc: 'CoinFund', category: 'AI', description: 'AI application development' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Raad Labs', vc: 'CoinFund', category: 'DePin', description: 'Meteorological sensor network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Matter Labs', vc: 'CoinFund', category: 'L1/L2', description: 'zkSync Ethereum scaling' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gunzilla Games', vc: 'CoinFund', category: 'Gaming', description: 'Off The Grid AAA game' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gizatech', vc: 'CoinFund', category: 'AI', description: 'Crypto x AI infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gensyn', vc: 'CoinFund', category: 'AI', description: 'Decentralized ML compute' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Movement Labs', vc: 'CoinFund', category: 'L1/L2', description: 'Move-based blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Monad', vc: 'CoinFund', category: 'L1/L2', description: 'High-performance L1' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Ondo Finance', vc: 'CoinFund', category: 'DeFi', description: 'Tokenized money market funds' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Dakota', vc: 'CoinFund', category: 'DeFi', description: 'Stablecoin-powered neobank' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Flying Tulip', vc: 'CoinFund', category: 'DeFi', description: 'Financial infrastructure' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// HYPERSPHERE - Major companies from 133 portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Yomi Games', vc: 'Hypersphere', category: 'Gaming', description: 'Blockchain gaming studio' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Subspace', vc: 'Hypersphere', category: 'Infrastructure', description: 'Decentralized blockchain infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Axelar', vc: 'Hypersphere', category: 'Infrastructure', description: 'Cross-chain communication protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Boba Network', vc: 'Hypersphere', category: 'L1/L2', description: 'Ethereum L2 optimistic rollup' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Multichain', vc: 'Hypersphere', category: 'Infrastructure', description: 'Cross-chain router' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Sei', vc: 'Hypersphere', category: 'L1/L2', description: 'Trading-optimized L1 blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Irys', vc: 'Hypersphere', category: 'Infrastructure', description: 'Programmable data link' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'BOB', vc: 'Hypersphere', category: 'L1/L2', description: 'Bitcoin-Ethereum bridge layer' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Subsquid', vc: 'Hypersphere', category: 'Infrastructure', description: 'Blockchain data indexing' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Covalent', vc: 'Hypersphere', category: 'Infrastructure', description: 'Blockchain data API' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Zenlink', vc: 'Hypersphere', category: 'DeFi', description: 'Cross-chain DEX on Polkadot' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Bit.Country', vc: 'Hypersphere', category: 'Metaverse', description: 'Individualized metaverse platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Blowfish', vc: 'Hypersphere', category: 'Security', description: 'Fraud detection and prevention' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Bware Labs', vc: 'Hypersphere', category: 'Infrastructure', description: 'Blockchain API services' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'XTAO', vc: 'Hypersphere', category: 'AI', description: 'Decentralized AI network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Lolli', vc: 'Hypersphere', category: 'Other', description: 'Bitcoin rewards app' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// ZEEPRIME - Major companies from 114 portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Polymarket', vc: 'Zeeprime', category: 'Trading', description: 'Decentralized prediction market' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Football.Fun', vc: 'Zeeprime', category: 'Gaming', description: 'Sports gaming platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Rivalz', vc: 'Zeeprime', category: 'AI', description: 'AI intel infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Blockcast', vc: 'Zeeprime', category: 'Infrastructure', description: 'Decentralized CDN on Solana' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Holyheld', vc: 'Zeeprime', category: 'DeFi', description: 'Blockchain reconciliation' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Olas', vc: 'Zeeprime', category: 'AI', description: 'Autonomous AI agents platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Kettle', vc: 'Zeeprime', category: 'Trading', description: 'On-chain luxury watch trading' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Bio Protocol', vc: 'Zeeprime', category: 'DeSci', description: 'Decentralized science protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gensyn', vc: 'Zeeprime', category: 'AI', description: 'Decentralized ML compute' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Spheron Network', vc: 'Zeeprime', category: 'DePin', description: 'Decentralized compute network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Pocket Universe', vc: 'Zeeprime', category: 'Security', description: 'Web3 security platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'SolanaFM', vc: 'Zeeprime', category: 'Infrastructure', description: 'Blockchain analytics for Solana' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// KRAKEN VENTURES - Major companies from 81 portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'CoinTracker', vc: 'Kraken', category: 'Other', description: 'Crypto portfolio tax platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Presail', vc: 'Kraken', category: 'Infrastructure', description: 'Token fundraising tool' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Anchorage Digital', vc: 'Kraken', category: 'Security', description: 'Institutional crypto custody' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Hashflow', vc: 'Kraken', category: 'DeFi', description: 'DEX with RFQ system' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'LimeWire', vc: 'Kraken', category: 'NFT', description: 'Music NFT marketplace' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Usual', vc: 'Kraken', category: 'DeFi', description: 'Stablecoin protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Sphere', vc: 'Kraken', category: 'Payments', description: 'Cross-border crypto payments' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Schuman Financial', vc: 'Kraken', category: 'DeFi', description: 'EUROP stablecoin' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Bubblemaps', vc: 'Kraken', category: 'Infrastructure', description: 'Blockchain visualization' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// VARIANT - Major companies from 77 portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Blockaid', vc: 'Variant', category: 'Security', description: 'Web3 security platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Farcaster', vc: 'Variant', category: 'Social', description: 'Decentralized social protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Magic Eden', vc: 'Variant', category: 'NFT', description: 'Leading NFT marketplace' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Phantom', vc: 'Variant', category: 'Wallet', description: 'Solana and Ethereum wallet' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Uniswap', vc: 'Variant', category: 'DeFi', description: 'Leading DEX protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'World', vc: 'Variant', category: 'Identity', description: 'Worldcoin identity network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Zora', vc: 'Variant', category: 'NFT', description: 'NFT protocol and marketplace' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Blackbird', vc: 'Variant', category: 'Other', description: 'Restaurant loyalty platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Aptos', vc: 'Variant', category: 'L1/L2', description: 'Move-based Layer 1' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Aleo', vc: 'Variant', category: 'L1/L2', description: 'Zero-knowledge blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Aztec Network', vc: 'Variant', category: 'L1/L2', description: 'Privacy L2 on Ethereum' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Ceramic', vc: 'Variant', category: 'Infrastructure', description: 'Decentralized data network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Dimo', vc: 'Variant', category: 'DePin', description: 'Connected vehicle network' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Cozy Finance', vc: 'Variant', category: 'DeFi', description: 'Protection markets protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Euler', vc: 'Variant', category: 'DeFi', description: 'Lending protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Gearbox', vc: 'Variant', category: 'DeFi', description: 'Leverage protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Goldfinch', vc: 'Variant', category: 'DeFi', description: 'Crypto credit protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Union', vc: 'Variant', category: 'DeFi', description: 'Multi-chain credit protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Yield Protocol', vc: 'Variant', category: 'DeFi', description: 'Fixed-rate lending' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Bonfire', vc: 'Variant', category: 'Social', description: 'Token-gated communities' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Catalog', vc: 'Variant', category: 'NFT', description: 'Music NFT platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Foundation', vc: 'Variant', category: 'NFT', description: 'NFT marketplace' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Friends with Benefits', vc: 'Variant', category: 'Social', description: 'Social DAO' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Loot', vc: 'Variant', category: 'Gaming', description: 'NFT game ecosystem' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'PleasrDAO', vc: 'Variant', category: 'NFT', description: 'NFT collector DAO' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Sound', vc: 'Variant', category: 'NFT', description: 'Music NFT platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Shibuya', vc: 'Variant', category: 'NFT', description: 'Decentralized film production' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: '3Box Labs', vc: 'Variant', category: 'Infrastructure', description: 'Decentralized data' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Reservoir', vc: 'Variant', category: 'NFT', description: 'NFT infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Subzero Labs', vc: 'Variant', category: 'Infrastructure', description: 'Web2-style blockchain platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'The Clearing', vc: 'Variant', category: 'Trading', description: 'Prediction market platform' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Project Eleven', vc: 'Variant', category: 'Security', description: 'Bitcoin quantum protection' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// GALAXY VENTURES - Major companies from 220+ portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: '1Money', vc: 'Galaxy', category: 'Payments', description: 'Stablecoin payment infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Arch Lending', vc: 'Galaxy', category: 'DeFi', description: 'Crypto lending protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Ethena', vc: 'Galaxy', category: 'DeFi', description: 'Synthetic dollar protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Monad', vc: 'Galaxy', category: 'L1/L2', description: 'High-performance Layer 1' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Plume', vc: 'Galaxy', category: 'L1/L2', description: 'Tokenized asset L2' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Rail', vc: 'Galaxy', category: 'Infrastructure', description: 'Privacy infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Rain', vc: 'Galaxy', category: 'Infrastructure', description: 'Smart contract automation' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'RedotPay', vc: 'Galaxy', category: 'Payments', description: 'Crypto payment solution' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Renzo', vc: 'Galaxy', category: 'DeFi', description: 'Liquid restaking for EigenLayer' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: '5ire', vc: 'Galaxy', category: 'L1/L2', description: 'Sustainability-focused blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'ChainPort', vc: 'Galaxy', category: 'Infrastructure', description: 'Blockchain bridge' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Yellow Card', vc: 'Galaxy', category: 'Trading', description: 'African crypto exchange' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Fireblocks', vc: 'Galaxy', category: 'Security', description: 'Enterprise crypto custody' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// ASYMMETRIC - Major companies from 18 portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Ranger Finance', vc: 'Asymmetric', category: 'DeFi', description: 'Bitcoin DeFi protocol' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Satflow', vc: 'Asymmetric', category: 'Infrastructure', description: 'Bitcoin infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Turnkey', vc: 'Asymmetric', category: 'Security', description: 'Wallet infrastructure' },</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// CIRCLE VENTURES - Major companies from 13 portfolio</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Sui', vc: 'Circle', category: 'L1/L2', description: 'Move-based Layer 1' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'NEAR Protocol', vc: 'Circle', category: 'L1/L2', description: 'Sharded PoS blockchain' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Digital Asset', vc: 'Circle', category: 'Infrastructure', description: 'Enterprise blockchain infrastructure' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Catena Labs', vc: 'Circle', category: 'Infrastructure', description: 'Blockchain development tools' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'OpenTrade', vc: 'Circle', category: 'Trading', description: 'Tokenized securities trading' },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ company: 'Obligate', vc: 'Circle', category: 'DeFi', description: 'Debt financing platform' },</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>let currentSort = { tab: 'all', column: null, direction: 'asc' };</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let filteredData = { all: [...allCompanies] };</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function initializeTabs() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData.all = [...allCompanies];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData.l1l2 = allCompanies.filter(c =&gt; c.category === 'L1/L2');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData.defi = allCompanies.filter(c =&gt; c.category === 'DeFi');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData.infra = allCompanies.filter(c =&gt; c.category === 'Infrastructure');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData['by-vc'] = allCompanies.filter(c =&gt; c.vc === 'Hack');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable('all');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable('l1l2');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable('defi');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable('infra');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable('by-vc');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function switchTab(tabName) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab').forEach(t =&gt; t.classList.remove('active'));</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-content').forEach(t =&gt; t.classList.remove('active'));</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>event.target.classList.add('active');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(`tab-${tabName}`).classList.add('active');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function renderTable(tab) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const tbody = document.getElementById(`tbody-${tab}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const data = filteredData[tab] || [];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (data.length === 0) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>tbody.innerHTML = `</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td colspan="4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="empty-state"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div style="font-size: 48px; margin-bottom: 15px;"&gt;🔍&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div&gt;No companies found&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>updateStats(tab, 0);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const includeVC = tab !== 'by-vc';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const includeCategory = tab !== 'l1l2' &amp;&amp; tab !== 'defi' &amp;&amp; tab !== 'infra';</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>tbody.innerHTML = data.map(item =&gt; `</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;strong&gt;${item.company}&lt;/strong&gt;&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>${includeVC ? `&lt;td&gt;&lt;span class="vc-tag tag-${item.vc.toLowerCase()}"&gt;${item.vc}&lt;/span&gt;&lt;/td&gt;` : ''}</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>${includeCategory ? `&lt;td&gt;&lt;span class="category-badge"&gt;${item.category}&lt;/span&gt;&lt;/td&gt;` : ''}</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td&gt;${item.description}&lt;/td&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>`).join('');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>updateStats(tab, data.length);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function updateStats(tab, count) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const totalEl = document.getElementById(`total${tab.charAt(0).toUpperCase() + tab.slice(1).replace('-', '')}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const visibleEl = document.getElementById(`visible${tab.charAt(0).toUpperCase() + tab.slice(1).replace('-', '')}`);</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (totalEl) totalEl.textContent = count;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (visibleEl) visibleEl.textContent = count;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function filterTable(tab) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const search = document.getElementById(`search${tab.charAt(0).toUpperCase() + tab.slice(1).replace('-', '')}`).value.toLowerCase();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const vcFilter = tab === 'all' ? document.getElementById('vcFilterAll').value : '';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const categoryFilter = tab === 'all' ? document.getElementById('categoryFilterAll').value : '';</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>let baseData = allCompanies;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (tab === 'l1l2') baseData = allCompanies.filter(c =&gt; c.category === 'L1/L2');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (tab === 'defi') baseData = allCompanies.filter(c =&gt; c.category === 'DeFi');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (tab === 'infra') baseData = allCompanies.filter(c =&gt; c.category === 'Infrastructure');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData[tab] = baseData.filter(item =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const matchesSearch = !search ||<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>item.company.toLowerCase().includes(search) ||</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>item.vc.toLowerCase().includes(search) ||</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>item.category.toLowerCase().includes(search) ||</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>item.description.toLowerCase().includes(search);</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>const matchesVC = !vcFilter || item.vc === vcFilter;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const matchesCategory = !categoryFilter || item.category === categoryFilter;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>return matchesSearch &amp;&amp; matchesVC &amp;&amp; matchesCategory;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable(tab);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function filterByVC() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const vc = document.getElementById('vcSelect').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData['by-vc'] = allCompanies.filter(c =&gt; c.vc === vc);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable('by-vc');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function sortTable(tab, columnIndex) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const columns = ['company', 'vc', 'category', 'description'];</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (tab === 'by-vc') columns.splice(1, 1);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (tab !== 'all') columns.splice(2, 1);</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const column = columns[columnIndex];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (currentSort.tab === tab &amp;&amp; currentSort.column === columnIndex) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>currentSort.direction = currentSort.direction === 'asc' ? 'desc' : 'asc';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>currentSort = { tab, column: columnIndex, direction: 'asc' };</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>filteredData[tab].sort((a, b) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>let aVal = a[column].toLowerCase();</p>
-<p class="p1"><span class="Apple-converted-space">                </span>let bVal = b[column].toLowerCase();</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (aVal &lt; bVal) return currentSort.direction === 'asc' ? -1 : 1;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (aVal &gt; bVal) return currentSort.direction === 'asc' ? 1 : -1;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>return 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>updateSortIndicators(tab, columnIndex);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderTable(tab);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function updateSortIndicators(tab, activeColumn) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const table = document.getElementById(`table${tab.charAt(0).toUpperCase() + tab.slice(1).replace('-', '')}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>table.querySelectorAll('th').forEach((th, index) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>th.classList.remove('sorted-asc', 'sorted-desc');</p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (index === activeColumn) {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>th.classList.add(`sorted-${currentSort.direction}`);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function exportToCSV(tab) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const data = tab === 'all' ? allCompanies : filteredData[tab];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const headers = ['Company', 'VC Investor', 'Category', 'Description'];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const csvContent = [</p>
-<p class="p1"><span class="Apple-converted-space">                </span>headers.join(','),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>...data.map(item =&gt;<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>[item.company, item.vc, item.category, `"${item.description}"`].join(',')</p>
-<p class="p1"><span class="Apple-converted-space">                </span>)</p>
-<p class="p1"><span class="Apple-converted-space">            </span>].join('\n');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>downloadCSV(csvContent, `vc-portfolio-${tab}.csv`);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function exportFiltered(tab) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const data = filteredData[tab];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const headers = ['Company', 'VC Investor', 'Category', 'Description'];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const csvContent = [</p>
-<p class="p1"><span class="Apple-converted-space">                </span>headers.join(','),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>...data.map(item =&gt;<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>[item.company, item.vc, item.category, `"${item.description}"`].join(',')</p>
-<p class="p1"><span class="Apple-converted-space">                </span>)</p>
-<p class="p1"><span class="Apple-converted-space">            </span>].join('\n');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>downloadCSV(csvContent, `vc-portfolio-filtered-${tab}.csv`);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function exportByVC() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const vc = document.getElementById('vcSelect').value;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const data = filteredData['by-vc'];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const headers = ['Company', 'Category', 'Description'];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const csvContent = [</p>
-<p class="p1"><span class="Apple-converted-space">                </span>headers.join(','),</p>
-<p class="p1"><span class="Apple-converted-space">                </span>...data.map(item =&gt;<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>[item.company, item.category, `"${item.description}"`].join(',')</p>
-<p class="p1"><span class="Apple-converted-space">                </span>)</p>
-<p class="p1"><span class="Apple-converted-space">            </span>].join('\n');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>downloadCSV(csvContent, `${vc}-portfolio.csv`);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function downloadCSV(content, filename) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const blob = new Blob([content], { type: 'text/csv' });</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const url = window.URL.createObjectURL(blob);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const a = document.createElement('a');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>a.href = url;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>a.download = filename;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(a);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>a.click();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.body.removeChild(a);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>window.URL.revokeObjectURL(url);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>initializeTabs();</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;Complete VC Portfolio Database - 800+ Companies&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>* { margin: 0; padding: 0; box-sizing: border-box; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #2D2D2D 0%, #1a1a1a 100%);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>min-height: 100vh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: #111;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.container {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>max-width: 1200px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin: 0 auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #fff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box-shadow: 0 20px 60px rgba(0,0,0,0.25);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>overflow: hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #000000 0%, #2D2D2D 100%);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: #fff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 40px 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-bottom: 3px solid #FF006B;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>h1 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 36px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight: 800;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>letter-spacing: -0.5px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-bottom: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>h1::before { content: "🚀 "; color: #FF006B; }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.subtitle {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>opacity: 0.9;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-bottom: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.header-note {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 14px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>opacity: 0.85;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-style: italic;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.content {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 28px 30px 40px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>line-height: 1.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.cta {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display: inline-block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #FF006B;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: #fff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>text-decoration: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 12px 18px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 8px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-weight: 700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.cta:hover { filter: brightness(1.05); }</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.footer {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>margin-top: 28px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 13px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>color: #666;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.kbd {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>display: inline-block;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>padding: 2px 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border: 1px solid #ddd;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-bottom-width: 2px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>border-radius: 4px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>background: #f7f7f7;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>font-size: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;div class="container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;header class="header"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;h1&gt;Complete VC Portfolio Database&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="subtitle"&gt;800+ companies • beautiful UI • one-click deploy&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="header-note"&gt;Drag this page to Vercel and you’re live in seconds.&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;main class="content"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p&gt;This is a static export of the landing page. Replace this copy with your own content or wire it to your data source later.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;p class="footer"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>Tip: if you ever see your browser showing the raw tags like</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="kbd"&gt;&amp;lt;html&amp;gt;&lt;/span&gt; and &lt;span class="kbd"&gt;&amp;lt;body&amp;gt;&lt;/span&gt;,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>it means your HTML was escaped or wrapped in a &lt;span class="kbd"&gt;&amp;lt;pre&amp;gt;&lt;/span&gt;/&lt;span class="kbd"&gt;&amp;lt;code&amp;gt;&lt;/span&gt; block.</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;a class="cta" href="https://vercel.com"&gt;Deploy another&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
 </body>
 </html>
